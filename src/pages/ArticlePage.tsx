@@ -38,6 +38,16 @@ const articles = [
 		readTime: "6 min read",
 		tags: ["Grafana", "Google Spreadsheets", "Google Cloud"],
 	},
+	{
+		id: 4,
+		slug: "abuela",
+		title: " ",
+		description:
+			" ",
+		date: "2026-12-04",
+		readTime: "3 min read",
+		tags: ["Personal", "In Memoriam"],
+	},
 ];
 
 const ArticlePage = () => {

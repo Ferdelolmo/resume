@@ -33,12 +33,21 @@ const Articles = () => {
       readTime: "6 min read",
       tags: ["Grafana", "Google Spreadsheets", "Google Cloud"],
     },
+    {
+      id: 4,
+      slug: "abuela",
+      title: "A mi abuela",
+      description: "",
+      date: "2026-12-04",
+      readTime: "3 min read",
+      tags: ["Personal"],
+    },
   ];
 
   return (
     <div className="min-h-screen bg-background">
       <Navigation />
-      
+
       <main className="container mx-auto px-6 pt-24 pb-12">
         <div className="max-w-4xl mx-auto">
           <div className="mb-12">
@@ -53,7 +62,7 @@ const Articles = () => {
           <div className="space-y-6">
             {articles.map((article) => (
               <Link to={`/articles/${article.slug}`} key={article.id}>
-                <Card 
+                <Card
                   className="group hover:shadow-xl transition-all duration-300 cursor-pointer border-border hover:border-primary/50"
                 >
                   <CardHeader>
