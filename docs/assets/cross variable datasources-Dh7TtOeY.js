@@ -1,0 +1,1 @@
+var e=`/assets/cross%20variable%20datasources-CfgCXJWm.md`;export{e as default};

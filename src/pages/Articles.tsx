@@ -42,6 +42,15 @@ const Articles = () => {
       readTime: "3 min read",
       tags: ["Personal"],
     },
+    {
+      id: 5,
+      slug: "cross variable datasources",
+      title: "Building Reusable Grafana Dashboards for Multi-Tenant Environments",
+      description: "How to decouple Grafana dashboards from hardcoded datasource UIDs using dashboard-level datasource variables so they scale across multi-tenant environments.",
+      date: "2026-12-04",
+      readTime: "5 min read",
+      tags: ["Grafana", "Observability", "Multi-Tenant"],
+    },
   ];
 
   return (
