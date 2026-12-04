@@ -16,5 +16,8 @@ else
   git commit -m "$COMMIT_MSG"
 fi
 
+echo "Pulling latest remote changes..."
+git pull --rebase
+
 echo "Pushing to remote..."
 git push
